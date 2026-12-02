@@ -1,0 +1,1247 @@
+{
+  "name": "Spain",
+  "slug": "spain",
+  "iso2": "ES",
+  "accent": "#AA151B",
+  "capital": "Madrid",
+  "officialName": "Kingdom of Spain",
+  "tagline": "La Moncloa, the ministries and the comunidades autónomas",
+  "population": "≈48.6 million",
+  "departmentsOnline": 21,
+  "languages": [
+    "Spanish",
+    "Catalan",
+    "Galician",
+    "Basque",
+    "Aranese"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Lists the Spanish Council of Ministers rather than a generic set",
+    "Keeps autonomous-community health and school services in view",
+    "Uses Cl@ve, Agencia Tributaria, SEPE and the DGT by name"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "presidency",
+    "foreign",
+    "defence",
+    "finance"
+  ],
+  "nationalFocus": "Cl@ve identity, the Agencia Tributaria, Sanidad's national frame and the autonomous communities' health services.",
+  "geo": {
+    "levels": [
+      "Autonomous community",
+      "Province",
+      "Municipality"
+    ],
+    "regions": [
+      {
+        "name": "Community of Madrid",
+        "districts": [
+          {
+            "name": "Madrid",
+            "areas": [
+              "Madrid",
+              "Alcalá de Henares",
+              "Móstoles"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Catalonia",
+        "districts": [
+          {
+            "name": "Barcelona",
+            "areas": [
+              "Barcelona",
+              "Hospitalet de Llobregat"
+            ]
+          },
+          {
+            "name": "Girona",
+            "areas": [
+              "Girona",
+              "Figueres"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Andalusia",
+        "districts": [
+          {
+            "name": "Seville",
+            "areas": [
+              "Seville",
+              "Dos Hermanas"
+            ]
+          },
+          {
+            "name": "Málaga",
+            "areas": [
+              "Málaga",
+              "Marbella"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Valencian Community",
+        "districts": [
+          {
+            "name": "Valencia",
+            "areas": [
+              "Valencia",
+              "Torrent"
+            ]
+          },
+          {
+            "name": "Alicante",
+            "areas": [
+              "Alicante",
+              "Elche"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Galicia",
+        "districts": [
+          {
+            "name": "A Coruña",
+            "areas": [
+              "A Coruña",
+              "Santiago de Compostela"
+            ]
+          },
+          {
+            "name": "Pontevedra",
+            "areas": [
+              "Vigo",
+              "Pontevedra"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Basque Country",
+        "districts": [
+          {
+            "name": "Bizkaia",
+            "areas": [
+              "Bilbao",
+              "Barakaldo"
+            ]
+          },
+          {
+            "name": "Gipuzkoa",
+            "areas": [
+              "Donostia",
+              "Irún"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Castile and León",
+        "districts": [
+          {
+            "name": "Valladolid",
+            "areas": [
+              "Valladolid"
+            ]
+          },
+          {
+            "name": "León",
+            "areas": [
+              "León",
+              "Ponferrada"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Canary Islands",
+        "districts": [
+          {
+            "name": "Las Palmas",
+            "areas": [
+              "Las Palmas de Gran Canaria",
+              "Arrecife"
+            ]
+          },
+          {
+            "name": "Santa Cruz de Tenerife",
+            "areas": [
+              "Santa Cruz de Tenerife",
+              "San Cristóbal de La Laguna"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Balearic Islands",
+        "districts": [
+          {
+            "name": "Balearic Islands",
+            "areas": [
+              "Palma",
+              "Ibiza"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ceuta",
+        "districts": [
+          {
+            "name": "Ceuta",
+            "areas": [
+              "Ceuta"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Melilla",
+        "districts": [
+          {
+            "name": "Melilla",
+            "areas": [
+              "Melilla"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The Cortes Generales legislate, the King is head of state, and the President of the Government leads the Council of Ministers.",
+  "executive": "Checked 2 December 2026: King Felipe VI is head of state. Pedro Sánchez is President of the Government and chairs the Council of Ministers from La Moncloa in Madrid.",
+  "repoDescription": "Citizen desk for Spain following the Council of Ministers under President Pedro Sánchez at La Moncloa, including Sanidad, the Agencia Tributaria and Cl@ve. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.lamoncloa.gob.es/",
+    "https://administracion.gob.es/",
+    "https://sede.agenciatributaria.gob.es/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The Ministry of Health sets the national health frame. Autonomous communities issue the tarjeta sanitaria and run hospitals and primary care.",
+      "services": [
+        {
+          "name": "Tarjeta sanitaria individual",
+          "description": "Ask the autonomous health service for the individual health card used in that community."
+        },
+        {
+          "name": "National transplant register pointer",
+          "description": "Find how a transplant or donation record is coordinated nationally."
+        },
+        {
+          "name": "Public-health alert",
+          "description": "Read a ministry alert that regional health services are asked to apply."
+        }
+      ],
+      "commonIssues": [
+        "Tarjeta sanitaria individual does not show the applicant in Spain",
+        "National transplant register pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health record"
+      ],
+      "documentTips": [
+        "Start Tarjeta sanitaria individual only after the identity document matches the spelling held by Ministry of Health.",
+        "Keep the receipt for National transplant register pointer; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tarjeta sanitaria individual",
+          "steps": [
+            {
+              "title": "Confirm Tarjeta sanitaria individual",
+              "body": "Check that Ministry of Health is the body that accepts Tarjeta sanitaria individual for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Tarjeta sanitaria individual. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Tarjeta sanitaria individual and save the reference number. Use it if you later ask about Public-health alert."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education, Vocational Training and Sports",
+      "icon": "GraduationCap",
+      "description": "This ministry sets the state education framework, vocational qualifications and national sport, while communities run most schools.",
+      "services": [
+        {
+          "name": "Homologation of a foreign title",
+          "description": "Ask the ministry to homologate a foreign non-university qualification."
+        },
+        {
+          "name": "Vocational certificate",
+          "description": "Request a vocational certificate recognised at state level."
+        },
+        {
+          "name": "National sports federation query",
+          "description": "Ask which federation licence a national competition requires."
+        }
+      ],
+      "commonIssues": [
+        "Homologation of a foreign title does not show the applicant in Spain",
+        "Vocational certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education, Vocational Training and Sports record"
+      ],
+      "documentTips": [
+        "Start Homologation of a foreign title only after the identity document matches the spelling held by Ministry of Education, Vocational Training and Sports.",
+        "Keep the receipt for Vocational certificate; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Homologation of a foreign title",
+          "steps": [
+            {
+              "title": "Confirm Homologation of a foreign title",
+              "body": "Check that Ministry of Education, Vocational Training and Sports is the body that accepts Homologation of a foreign title for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Homologation of a foreign title. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Homologation of a foreign title and save the reference number. Use it if you later ask about National sports federation query."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "presidency",
+      "name": "Ministry of the Presidency, Justice and Relations with the Cortes",
+      "icon": "Scale",
+      "description": "The presidency ministry coordinates government, relations with the Cortes and, in the current structure, justice including the civil register and nationality files.",
+      "services": [
+        {
+          "name": "Civil-register certificate",
+          "description": "Order a birth, marriage or death certificate from the registro civil."
+        },
+        {
+          "name": "Nationality file",
+          "description": "Follow a Spanish nationality file lodged with the justice administration."
+        },
+        {
+          "name": "BOE citation",
+          "description": "Find the official text of a rule in the Boletín Oficial del Estado."
+        }
+      ],
+      "commonIssues": [
+        "Civil-register certificate does not show the applicant in Spain",
+        "Nationality file was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of the Presidency, Justice and Relations with the Cortes record"
+      ],
+      "documentTips": [
+        "Start Civil-register certificate only after the identity document matches the spelling held by Ministry of the Presidency, Justice and Relations with the Cortes.",
+        "Keep the receipt for Nationality file; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Civil-register certificate",
+          "steps": [
+            {
+              "title": "Confirm Civil-register certificate",
+              "body": "Check that Ministry of the Presidency, Justice and Relations with the Cortes is the body that accepts Civil-register certificate for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Civil-register certificate. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Civil-register certificate and save the reference number. Use it if you later ask about BOE citation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs, European Union and Cooperation",
+      "icon": "Globe",
+      "description": "Foreign policy, EU affairs, cooperation and consular protection are this ministry's work. Passports inside Spain are a police function of the interior ministry.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Contact a Spanish consulate abroad in an emergency."
+        },
+        {
+          "name": "Apostille",
+          "description": "Ask how a Spanish public document receives an apostille."
+        },
+        {
+          "name": "Visa for a visitor",
+          "description": "See which consulate accepts a visa application to enter Spain."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Spain",
+        "Apostille was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs, European Union and Cooperation record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs, European Union and Cooperation.",
+        "Keep the receipt for Apostille; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs, European Union and Cooperation is the body that accepts Consular assistance for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Visa for a visitor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of Defence",
+      "icon": "Shield",
+      "description": "The Armed Forces, military service records and defence industry controls sit with the defence ministry.",
+      "services": [
+        {
+          "name": "Armed Forces recruitment",
+          "description": "Apply through the recruitment process the ministry publishes."
+        },
+        {
+          "name": "Military service record",
+          "description": "Request a certificate of service."
+        },
+        {
+          "name": "Defence export query",
+          "description": "Ask which licence a defence-related export needs."
+        }
+      ],
+      "commonIssues": [
+        "Armed Forces recruitment does not show the applicant in Spain",
+        "Military service record was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Defence record"
+      ],
+      "documentTips": [
+        "Start Armed Forces recruitment only after the identity document matches the spelling held by Ministry of Defence.",
+        "Keep the receipt for Military service record; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Armed Forces recruitment",
+          "steps": [
+            {
+              "title": "Confirm Armed Forces recruitment",
+              "body": "Check that Ministry of Defence is the body that accepts Armed Forces recruitment for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Armed Forces recruitment. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Armed Forces recruitment and save the reference number. Use it if you later ask about Defence export query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The finance ministry is the parent of the Agencia Tributaria, which runs income tax, VAT and customs for the state.",
+      "services": [
+        {
+          "name": "Agencia Tributaria income tax",
+          "description": "File the IRPF return on the Agencia Tributaria electronic office."
+        },
+        {
+          "name": "Censo de empresarios",
+          "description": "Register a business on the tax census."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Lodge a customs declaration with the tax agency."
+        }
+      ],
+      "commonIssues": [
+        "Agencia Tributaria income tax does not show the applicant in Spain",
+        "Censo de empresarios was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance record"
+      ],
+      "documentTips": [
+        "Start Agencia Tributaria income tax only after the identity document matches the spelling held by Ministry of Finance.",
+        "Keep the receipt for Censo de empresarios; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Agencia Tributaria income tax",
+          "steps": [
+            {
+              "title": "Confirm Agencia Tributaria income tax",
+              "body": "Check that Ministry of Finance is the body that accepts Agencia Tributaria income tax for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Agencia Tributaria income tax. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Agencia Tributaria income tax and save the reference number. Use it if you later ask about Customs declaration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior",
+      "icon": "Shield",
+      "description": "The National Police, Civil Guard, passports, the DNI electronic identity card and public security are interior-ministry responsibilities.",
+      "services": [
+        {
+          "name": "DNI electrónico",
+          "description": "Renew the Documento Nacional de Identidad at a national police documentation office."
+        },
+        {
+          "name": "Spanish passport",
+          "description": "Apply for a passport at the national police office that issues travel documents."
+        },
+        {
+          "name": "Extranjería appointment",
+          "description": "Book an extranjería appointment for a residence file."
+        }
+      ],
+      "commonIssues": [
+        "DNI electrónico does not show the applicant in Spain",
+        "Spanish passport was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of the Interior record"
+      ],
+      "documentTips": [
+        "Start DNI electrónico only after the identity document matches the spelling held by Ministry of the Interior.",
+        "Keep the receipt for Spanish passport; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File DNI electrónico",
+          "steps": [
+            {
+              "title": "Confirm DNI electrónico",
+              "body": "Check that Ministry of the Interior is the body that accepts DNI electrónico for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for DNI electrónico. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit DNI electrónico and save the reference number. Use it if you later ask about Extranjería appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport and Sustainable Mobility",
+      "icon": "Train",
+      "description": "Roads, rail, ports and the DGT traffic authority sit with this ministry. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "DGT driving licence",
+          "description": "Renew or exchange a driving licence through the Dirección General de Tráfico."
+        },
+        {
+          "name": "Vehicle report",
+          "description": "Request a vehicle report from the DGT register."
+        },
+        {
+          "name": "Rail passenger claim",
+          "description": "Claim under rail passenger rights on a state-network service."
+        }
+      ],
+      "commonIssues": [
+        "DGT driving licence does not show the applicant in Spain",
+        "Vehicle report was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Transport and Sustainable Mobility record"
+      ],
+      "documentTips": [
+        "Start DGT driving licence only after the identity document matches the spelling held by Ministry of Transport and Sustainable Mobility.",
+        "Keep the receipt for Vehicle report; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File DGT driving licence",
+          "steps": [
+            {
+              "title": "Confirm DGT driving licence",
+              "body": "Check that Ministry of Transport and Sustainable Mobility is the body that accepts DGT driving licence for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for DGT driving licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit DGT driving licence and save the reference number. Use it if you later ask about Rail passenger claim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour and Social Economy",
+      "icon": "Briefcase",
+      "description": "Labour rules and SEPE, the public employment service, sit with this ministry. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "SEPE unemployment benefit",
+          "description": "Claim a prestación por desempleo at SEPE."
+        },
+        {
+          "name": "Employment contract registration",
+          "description": "Check that a contract is registered with the public employment service."
+        },
+        {
+          "name": "Labour inspection complaint",
+          "description": "Report a labour breach to the Inspección de Trabajo."
+        }
+      ],
+      "commonIssues": [
+        "SEPE unemployment benefit does not show the applicant in Spain",
+        "Employment contract registration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Labour and Social Economy record"
+      ],
+      "documentTips": [
+        "Start SEPE unemployment benefit only after the identity document matches the spelling held by Ministry of Labour and Social Economy.",
+        "Keep the receipt for Employment contract registration; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SEPE unemployment benefit",
+          "steps": [
+            {
+              "title": "Confirm SEPE unemployment benefit",
+              "body": "Check that Ministry of Labour and Social Economy is the body that accepts SEPE unemployment benefit for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for SEPE unemployment benefit. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit SEPE unemployment benefit and save the reference number. Use it if you later ask about Labour inspection complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "industry",
+      "name": "Ministry of Industry and Tourism",
+      "icon": "Factory",
+      "description": "Industry policy, tourism and small-industry programmes are grouped in this ministry.",
+      "services": [
+        {
+          "name": "Industry incentive query",
+          "description": "Ask which industrial incentive a project in a province can use."
+        },
+        {
+          "name": "Tourism register",
+          "description": "Register a tourism accommodation where the state or regional rule requires a filing the ministry coordinates."
+        },
+        {
+          "name": "Quality mark query",
+          "description": "Ask about an industrial quality or safety mark the ministry supervises."
+        }
+      ],
+      "commonIssues": [
+        "Industry incentive query does not show the applicant in Spain",
+        "Tourism register was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Industry and Tourism record"
+      ],
+      "documentTips": [
+        "Start Industry incentive query only after the identity document matches the spelling held by Ministry of Industry and Tourism.",
+        "Keep the receipt for Tourism register; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Industry incentive query",
+          "steps": [
+            {
+              "title": "Confirm Industry incentive query",
+              "body": "Check that Ministry of Industry and Tourism is the body that accepts Industry incentive query for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Industry incentive query. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Industry incentive query and save the reference number. Use it if you later ask about Quality mark query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Fisheries and Food",
+      "icon": "Wheat",
+      "description": "Farm payments, fisheries and food control at state level are this ministry's field.",
+      "services": [
+        {
+          "name": "CAP payment file",
+          "description": "Submit a common agricultural policy aid file through the paying route the ministry coordinates."
+        },
+        {
+          "name": "Fishing licence",
+          "description": "Apply for a state fishing authorisation."
+        },
+        {
+          "name": "Food alert",
+          "description": "Read a food alert published for consumers and businesses."
+        }
+      ],
+      "commonIssues": [
+        "CAP payment file does not show the applicant in Spain",
+        "Fishing licence was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture, Fisheries and Food record"
+      ],
+      "documentTips": [
+        "Start CAP payment file only after the identity document matches the spelling held by Ministry of Agriculture, Fisheries and Food.",
+        "Keep the receipt for Fishing licence; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CAP payment file",
+          "steps": [
+            {
+              "title": "Confirm CAP payment file",
+              "body": "Check that Ministry of Agriculture, Fisheries and Food is the body that accepts CAP payment file for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for CAP payment file. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit CAP payment file and save the reference number. Use it if you later ask about Food alert."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "territorial",
+      "name": "Ministry of Territorial Policy and Democratic Memory",
+      "icon": "Landmark",
+      "description": "Cooperation with autonomous communities and democratic-memory programmes are this ministry's mandate.",
+      "services": [
+        {
+          "name": "Conference of Presidents note",
+          "description": "Read the published conclusions of a territorial coordination meeting."
+        },
+        {
+          "name": "Democratic memory procedure",
+          "description": "Ask how a democratic-memory procedure is opened."
+        },
+        {
+          "name": "Local cooperation call",
+          "description": "Find a cooperation call aimed at a municipality or community."
+        }
+      ],
+      "commonIssues": [
+        "Conference of Presidents note does not show the applicant in Spain",
+        "Democratic memory procedure was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Territorial Policy and Democratic Memory record"
+      ],
+      "documentTips": [
+        "Start Conference of Presidents note only after the identity document matches the spelling held by Ministry of Territorial Policy and Democratic Memory.",
+        "Keep the receipt for Democratic memory procedure; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Conference of Presidents note",
+          "steps": [
+            {
+              "title": "Confirm Conference of Presidents note",
+              "body": "Check that Ministry of Territorial Policy and Democratic Memory is the body that accepts Conference of Presidents note for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Conference of Presidents note. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Conference of Presidents note and save the reference number. Use it if you later ask about Local cooperation call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ecology",
+      "name": "Ministry for the Ecological Transition and the Demographic Challenge",
+      "icon": "Leaf",
+      "description": "Climate, energy transition, water and the demographic challenge are coordinated here.",
+      "services": [
+        {
+          "name": "Environmental assessment",
+          "description": "File or follow a state environmental assessment."
+        },
+        {
+          "name": "Water concession",
+          "description": "Ask about a state water concession on an inter-community basin."
+        },
+        {
+          "name": "Just-transition aid",
+          "description": "Find an aid aimed at a territory in industrial transition."
+        }
+      ],
+      "commonIssues": [
+        "Environmental assessment does not show the applicant in Spain",
+        "Water concession was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry for the Ecological Transition and the Demographic Challenge record"
+      ],
+      "documentTips": [
+        "Start Environmental assessment only after the identity document matches the spelling held by Ministry for the Ecological Transition and the Demographic Challenge.",
+        "Keep the receipt for Water concession; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental assessment",
+          "steps": [
+            {
+              "title": "Confirm Environmental assessment",
+              "body": "Check that Ministry for the Ecological Transition and the Demographic Challenge is the body that accepts Environmental assessment for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Environmental assessment. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Environmental assessment and save the reference number. Use it if you later ask about Just-transition aid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "housing",
+      "name": "Ministry of Housing and Urban Agenda",
+      "icon": "Home",
+      "description": "State housing policy, the urban agenda and support that communities then deliver sit with this ministry.",
+      "services": [
+        {
+          "name": "State housing-aid pointer",
+          "description": "Find which state housing aid a community is implementing."
+        },
+        {
+          "name": "Rent-support query",
+          "description": "Ask whether a rent-support line is open for a municipality."
+        },
+        {
+          "name": "Urban-agenda indicator",
+          "description": "Read an urban-agenda commitment that applies to a city."
+        }
+      ],
+      "commonIssues": [
+        "State housing-aid pointer does not show the applicant in Spain",
+        "Rent-support query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Housing and Urban Agenda record"
+      ],
+      "documentTips": [
+        "Start State housing-aid pointer only after the identity document matches the spelling held by Ministry of Housing and Urban Agenda.",
+        "Keep the receipt for Rent-support query; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File State housing-aid pointer",
+          "steps": [
+            {
+              "title": "Confirm State housing-aid pointer",
+              "body": "Check that Ministry of Housing and Urban Agenda is the body that accepts State housing-aid pointer for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for State housing-aid pointer. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit State housing-aid pointer and save the reference number. Use it if you later ask about Urban-agenda indicator."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "culture",
+      "name": "Ministry of Culture",
+      "icon": "BookOpen",
+      "description": "State museums, heritage exports and cultural programmes are this ministry's work.",
+      "services": [
+        {
+          "name": "Cultural-goods export permit",
+          "description": "Apply for a permit before a protected cultural good leaves Spain."
+        },
+        {
+          "name": "State museum research request",
+          "description": "Request access to a state museum archive."
+        },
+        {
+          "name": "Cultural grant",
+          "description": "Apply to a ministry cultural grant."
+        }
+      ],
+      "commonIssues": [
+        "Cultural-goods export permit does not show the applicant in Spain",
+        "State museum research request was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Culture record"
+      ],
+      "documentTips": [
+        "Start Cultural-goods export permit only after the identity document matches the spelling held by Ministry of Culture.",
+        "Keep the receipt for State museum research request; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cultural-goods export permit",
+          "steps": [
+            {
+              "title": "Confirm Cultural-goods export permit",
+              "body": "Check that Ministry of Culture is the body that accepts Cultural-goods export permit for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Cultural-goods export permit. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Cultural-goods export permit and save the reference number. Use it if you later ask about Cultural grant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rights",
+      "name": "Ministry of Social Rights, Consumer Affairs and 2030 Agenda",
+      "icon": "HandHeart",
+      "description": "Social rights, consumer protection and the 2030 agenda at state level are grouped here.",
+      "services": [
+        {
+          "name": "Consumer complaint pointer",
+          "description": "Find whether a consumer complaint goes to the state office or the autonomous consumer service."
+        },
+        {
+          "name": "Dependency-system query",
+          "description": "Ask how the state dependency system relates to the community assessment."
+        },
+        {
+          "name": "Social-rights grant",
+          "description": "Apply to a published social-rights grant."
+        }
+      ],
+      "commonIssues": [
+        "Consumer complaint pointer does not show the applicant in Spain",
+        "Dependency-system query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Social Rights, Consumer Affairs and 2030 Agenda record"
+      ],
+      "documentTips": [
+        "Start Consumer complaint pointer only after the identity document matches the spelling held by Ministry of Social Rights, Consumer Affairs and 2030 Agenda.",
+        "Keep the receipt for Dependency-system query; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consumer complaint pointer",
+          "steps": [
+            {
+              "title": "Confirm Consumer complaint pointer",
+              "body": "Check that Ministry of Social Rights, Consumer Affairs and 2030 Agenda is the body that accepts Consumer complaint pointer for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consumer complaint pointer. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consumer complaint pointer and save the reference number. Use it if you later ask about Social-rights grant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "science",
+      "name": "Ministry of Science, Innovation and Universities",
+      "icon": "University",
+      "description": "Universities, research funding and innovation policy at state level sit with this ministry.",
+      "services": [
+        {
+          "name": "University degree verification",
+          "description": "Request verification of a Spanish university degree."
+        },
+        {
+          "name": "State research call",
+          "description": "Find a state research call open to universities and centres."
+        },
+        {
+          "name": "Homologation of a foreign university degree",
+          "description": "Ask the ministry to homologate a foreign university degree."
+        }
+      ],
+      "commonIssues": [
+        "University degree verification does not show the applicant in Spain",
+        "State research call was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Science, Innovation and Universities record"
+      ],
+      "documentTips": [
+        "Start University degree verification only after the identity document matches the spelling held by Ministry of Science, Innovation and Universities.",
+        "Keep the receipt for State research call; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File University degree verification",
+          "steps": [
+            {
+              "title": "Confirm University degree verification",
+              "body": "Check that Ministry of Science, Innovation and Universities is the body that accepts University degree verification for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for University degree verification. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit University degree verification and save the reference number. Use it if you later ask about Homologation of a foreign university degree."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "inclusion",
+      "name": "Ministry of Inclusion, Social Security and Migration",
+      "icon": "Users",
+      "description": "Social security, pensions and migration policy are this ministry's field. The Tesorería General de la Seguridad Social and the INSS are the service arms.",
+      "services": [
+        {
+          "name": "Social-security affiliation",
+          "description": "Register or correct affiliation with the Tesorería General de la Seguridad Social."
+        },
+        {
+          "name": "Pension claim",
+          "description": "Claim a pension at the Instituto Nacional de la Seguridad Social."
+        },
+        {
+          "name": "Migration authorisation",
+          "description": "Follow a migration authorisation the ministry's secretariat handles."
+        }
+      ],
+      "commonIssues": [
+        "Social-security affiliation does not show the applicant in Spain",
+        "Pension claim was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Inclusion, Social Security and Migration record"
+      ],
+      "documentTips": [
+        "Start Social-security affiliation only after the identity document matches the spelling held by Ministry of Inclusion, Social Security and Migration.",
+        "Keep the receipt for Pension claim; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social-security affiliation",
+          "steps": [
+            {
+              "title": "Confirm Social-security affiliation",
+              "body": "Check that Ministry of Inclusion, Social Security and Migration is the body that accepts Social-security affiliation for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Social-security affiliation. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Social-security affiliation and save the reference number. Use it if you later ask about Migration authorisation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital",
+      "name": "Ministry for Digital Transformation and the Civil Service",
+      "icon": "Radio",
+      "description": "Cl@ve, the digital administration and the civil service are coordinated by this ministry.",
+      "services": [
+        {
+          "name": "Cl@ve registration",
+          "description": "Register for Cl@ve so other Spanish offices can identify you online."
+        },
+        {
+          "name": "Carpeta Ciudadana",
+          "description": "Open the citizen folder that shows filings across administrations."
+        },
+        {
+          "name": "Civil-service vacancy",
+          "description": "Find a state civil-service vacancy published for competition."
+        }
+      ],
+      "commonIssues": [
+        "Cl@ve registration does not show the applicant in Spain",
+        "Carpeta Ciudadana was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry for Digital Transformation and the Civil Service record"
+      ],
+      "documentTips": [
+        "Start Cl@ve registration only after the identity document matches the spelling held by Ministry for Digital Transformation and the Civil Service.",
+        "Keep the receipt for Carpeta Ciudadana; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cl@ve registration",
+          "steps": [
+            {
+              "title": "Confirm Cl@ve registration",
+              "body": "Check that Ministry for Digital Transformation and the Civil Service is the body that accepts Cl@ve registration for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Cl@ve registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Cl@ve registration and save the reference number. Use it if you later ask about Civil-service vacancy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "equality",
+      "name": "Ministry of Equality",
+      "icon": "Users",
+      "description": "Equality policy and gender-violence support coordinated at state level sit with this ministry.",
+      "services": [
+        {
+          "name": "016 support line pointer",
+          "description": "Find the 016 gender-violence support channel and the local resource it connects to."
+        },
+        {
+          "name": "Equality plan query",
+          "description": "Ask when a company equality plan must be registered."
+        },
+        {
+          "name": "Equality grant",
+          "description": "Apply to an equality grant the ministry publishes."
+        }
+      ],
+      "commonIssues": [
+        "016 support line pointer does not show the applicant in Spain",
+        "Equality plan query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Equality record"
+      ],
+      "documentTips": [
+        "Start 016 support line pointer only after the identity document matches the spelling held by Ministry of Equality.",
+        "Keep the receipt for Equality plan query; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File 016 support line pointer",
+          "steps": [
+            {
+              "title": "Confirm 016 support line pointer",
+              "body": "Check that Ministry of Equality is the body that accepts 016 support line pointer for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for 016 support line pointer. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit 016 support line pointer and save the reference number. Use it if you later ask about Equality grant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "youth",
+      "name": "Ministry of Youth and Children",
+      "icon": "Users",
+      "description": "Youth policy and child-rights coordination at state level are this ministry's mandate, created as its own department.",
+      "services": [
+        {
+          "name": "Youth card or programme",
+          "description": "Find a state youth programme open in a community."
+        },
+        {
+          "name": "Child-rights complaint pointer",
+          "description": "Ask which office receives a child-rights complaint."
+        },
+        {
+          "name": "Youth participation call",
+          "description": "Apply to a youth participation call."
+        }
+      ],
+      "commonIssues": [
+        "Youth card or programme does not show the applicant in Spain",
+        "Child-rights complaint pointer was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Youth and Children record"
+      ],
+      "documentTips": [
+        "Start Youth card or programme only after the identity document matches the spelling held by Ministry of Youth and Children.",
+        "Keep the receipt for Child-rights complaint pointer; local counters in Spain ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Youth card or programme",
+          "steps": [
+            {
+              "title": "Confirm Youth card or programme",
+              "body": "Check that Ministry of Youth and Children is the body that accepts Youth card or programme for a resident of Spain, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Youth card or programme. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Youth card or programme and save the reference number. Use it if you later ask about Youth participation call."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
